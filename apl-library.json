@@ -1,0 +1,20 @@
+{
+  "name": "curio",
+  "package": "curio",
+  "version": "1.0.0",
+  "title": "مكتبة curio — برمجة غير متزامنة بسيطة للغة APL",
+  "description": "برمجة غير متزامنة بسيطة. كلمات عربية للغة APL تلف حزمة curio.",
+  "entry": "curio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "curio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "curio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-curio"
+}
